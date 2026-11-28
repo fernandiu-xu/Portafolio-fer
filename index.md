@@ -71,6 +71,12 @@ nav_exclude: true
         <p>El diseño y la construcción de un brazo de MDF, controlado con Arduino, servomotores y potenciómetros.</p>
         <span class="fer-card__action">Conocer el proyecto <span aria-hidden="true">↗</span></span>
       </a>
+      <a class="fer-card" href="{{ '/maquina-cnc/' | relative_url }}">
+        <span class="fer-card__number">07 / Automatización</span>
+        <span class="fer-card__title">Máquina CNC</span>
+        <p>Adaptación de una CNC de tres ejes con Arduino, motores paso a paso y lápiz 3D para dibujar un corazón.</p>
+        <span class="fer-card__action">Ver el proyecto <span aria-hidden="true">↗</span></span>
+      </a>
       <a class="fer-card" href="{{ '/videojuego/' | relative_url }}">
         <span class="fer-card__number">06 / Programación web</span>
         <span class="fer-card__title">NEON: Última señal</span>
