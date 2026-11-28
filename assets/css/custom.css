@@ -619,3 +619,8 @@ body { background-color: #fffdfb; }
   box-shadow: none !important;
   transform: none;
 }
+
+/* ===== Tarjeta amarilla de Máquina CNC ===== */
+.fer-home a.fer-card-cnc,
+.fer-home a.fer-card-cnc:visited { background-color: #fffdf2; }
+.fer-home a.fer-card-cnc:hover { background-color: #fff8df; }
