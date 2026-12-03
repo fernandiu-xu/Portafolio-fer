@@ -13,6 +13,42 @@ permalink: /maquina-cnc/
 
 <div class="fer-project-meta"><span>3 ejes · X, Y y Z</span><span>Perfiles de aluminio 2020</span><span>SolidWorks</span><span>Arduino UNO</span><span>CNC Shield</span><span>Lápiz 3D</span></div>
 
+
+
+## Materiales y componentes utilizados
+<p>Para construir y adaptar la máquina reunimos componentes estructurales, piezas de transmisión, elementos electrónicos y la herramienta de impresión. La siguiente tabla resume los materiales y la función que cumplen dentro del proyecto.</p>
+
+<div class="fer-cnc-materials-illustration" role="img" aria-label="Ilustración esquemática de una máquina CNC de tres ejes con lápiz 3D">
+  <svg viewBox="0 0 640 260" xmlns="http://www.w3.org/2000/svg" width="100%" height="auto" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M95 205V48H545V205M95 48H545M95 205H545"/><path d="M145 48V205M495 48V205" opacity=".45"/>
+      <path d="M180 105H460M180 105V128M460 105V128"/><path d="M205 128H435V175H205Z" opacity=".7"/>
+      <path d="M320 105V145M300 145H340V177H300Z"/><path d="M320 177V215"/>
+      <path d="M308 215H332L326 238H314Z"/><path d="M180 87H460" stroke-dasharray="7 9" opacity=".5"/>
+    </g>
+    <g fill="#e7b83e"><circle cx="145" cy="48" r="9"/><circle cx="495" cy="48" r="9"/><circle cx="205" cy="128" r="7"/><circle cx="435" cy="128" r="7"/><path d="M306 239h28l-5 8h-18z"/></g>
+    <g fill="currentColor" font-family="Arial,sans-serif" font-size="13"><text x="320" y="25" text-anchor="middle" font-weight="bold">Estructura cartesiana · X / Y / Z</text><text x="320" y="257" text-anchor="middle">Lápiz 3D en el cabezal</text></g>
+  </svg>
+</div>
+
+<div class="fer-cnc-materials-wrap">
+<table class="fer-cnc-materials">
+<thead><tr><th>Material o componente</th><th>¿Para qué se utilizó?</th></tr></thead>
+<tbody>
+<tr><td><strong>Perfiles de aluminio 2020</strong></td><td>Formar el bastidor y la estructura modular de la máquina.</td></tr>
+<tr><td><strong>Escuadras, tuercas tipo T y tornillería</strong></td><td>Unir los perfiles y fijar los soportes.</td></tr>
+<tr><td><strong>Piezas diseñadas en SolidWorks</strong></td><td>Crear soportes, placas y adaptadores con las medidas necesarias.</td></tr>
+<tr><td><strong>Motores paso a paso NEMA 17</strong></td><td>Proporcionar el movimiento controlado de los ejes.</td></tr>
+<tr><td><strong>Banda GT2 y polea</strong></td><td>Transmitir el movimiento lineal del eje correspondiente.</td></tr>
+<tr><td><strong>Husillo Acme T8, tuerca y cople</strong></td><td>Convertir el giro del motor en desplazamiento lineal.</td></tr>
+<tr><td><strong>Varillas y bloques lineales</strong></td><td>Guiar y mantener alineado el desplazamiento.</td></tr>
+<tr><td><strong>Arduino UNO, CNC Shield y drivers A4988</strong></td><td>Conectar y controlar los motores de la máquina.</td></tr>
+<tr><td><strong>Fuente de alimentación de 12 V</strong></td><td>Alimentar el sistema de movimiento según la configuración utilizada.</td></tr>
+<tr><td><strong>Lápiz 3D y filamento</strong></td><td>Depositar material y realizar los trazos o figuras de prueba.</td></tr>
+</tbody>
+</table>
+</div>
+
 <nav class="fer-jump-nav" aria-label="Contenido del proyecto">
   <a href="#objetivo">Objetivo</a><a href="#diseno">Diseño 3D</a><a href="#fabricacion">Fabricación</a><a href="#ensamble">Ensamble</a><a href="#electronica">Electrónica</a><a href="#primera-prueba">Primera prueba</a><a href="#aprendizajes">Aprendizajes</a><a href="#resultado">Video final</a>
 </nav>
@@ -172,4 +208,14 @@ permalink: /maquina-cnc/
 .fer-cnc-cards--three article{background:#fff9e8}
 .fer-cnc-source{margin-top:2rem;padding-top:1rem;border-top:1px solid #eadfe3;color:#766b70;font-size:.78rem;line-height:1.6}
 @media(max-width:700px){.fer-cnc-gallery{grid-template-columns:1fr}.fer-cnc-cards{grid-template-columns:1fr}.fer-cnc-highlight,.fer-cnc-closing{padding:1.1rem}.fer-cnc-figure,.fer-cnc-video{padding:.55rem}}
+
+<style>
+.fer-cnc-materials-illustration{max-width:640px;margin:1.2rem auto;padding:1rem 1.4rem;border:1px solid #eadfe3;border-radius:16px;background:linear-gradient(135deg,#fffaf0,#fff);color:#4b4650}
+.fer-cnc-materials-wrap{overflow-x:auto;margin:1rem 0 2rem;border:1px solid #eadfe3;border-radius:14px;background:#fff}
+.fer-cnc-materials{width:100%;border-collapse:collapse;font-size:.94rem}
+.fer-cnc-materials th{background:#f4c94f;color:#3e3520;text-align:left;padding:.85rem 1rem}
+.fer-cnc-materials td{padding:.8rem 1rem;border-top:1px solid #eee5e8;vertical-align:top}
+.fer-cnc-materials tbody tr:nth-child(even){background:#fffaf1}
+@media(max-width:650px){.fer-cnc-materials{min-width:560px}}
+</style>
 </style>
