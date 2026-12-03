@@ -1,3 +1,8 @@
+---
+layout: default
+title: Cubo en SolidWorks
+nav_order: 5
+---
 
 <style>
 .fer-cubo-materials-wrap{overflow-x:auto;margin:1.2rem 0 2rem;border:1px solid #eadfe3;border-radius:14px;background:#fff}
@@ -8,11 +13,6 @@
 .fer-cubo-material-icon{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:.7rem;border:1px solid #f0dce3;border-radius:12px;background:#fff3f7;font-size:1.45rem;vertical-align:middle}
 @media(max-width:650px){.fer-cubo-materials{min-width:620px}}
 </style>
----
-layout: default
-title: Cubo en SolidWorks
-nav_order: 5
----
 
 <p class="fer-page-label">Proyecto 03 · Diseño y fabricación</p>
 
