@@ -32,6 +32,12 @@ permalink: /maquina-cnc/
   <figcaption>Modelos CAD de soportes y placas. Las perforaciones permiten fijar las piezas y unirlas con otros elementos del ensamble.</figcaption>
 </figure>
 
+<div class="fer-cnc-gallery">
+  <figure><img src="{{ '/assets/img/cnc/pieza-cad-01.webp' | relative_url }}" alt="Primera pieza mecánica modelada en SolidWorks" loading="lazy"><figcaption>Soporte diseñado en CAD.</figcaption></figure>
+  <figure><img src="{{ '/assets/img/cnc/pieza-cad-02.webp' | relative_url }}" alt="Placa mecánica con perforaciones diseñada en SolidWorks" loading="lazy"><figcaption>Placa con perforaciones de montaje.</figcaption></figure>
+  <figure><img src="{{ '/assets/img/cnc/pieza-cad-03.webp' | relative_url }}" alt="Pieza mecánica adicional diseñada en SolidWorks" loading="lazy"><figcaption>Geometría de una pieza complementaria.</figcaption></figure>
+</div>
+
 <p>En los modelos se trabajaron geometrías con bordes redondeados, perforaciones de fijación, aberturas centrales y zonas de apoyo. Cada forma responde a una necesidad mecánica: sujetar, unir, permitir el paso de un eje o mantener una pieza en su posición.</p>
 
 ### ¿Por qué diseñar antes de fabricar?
@@ -54,6 +60,11 @@ permalink: /maquina-cnc/
   <figcaption>Proceso de armado: perfiles, escuadras, uniones, husillo y montaje del motor.</figcaption>
 </figure>
 
+<div class="fer-cnc-gallery">
+  <figure><img src="{{ '/assets/img/cnc/armado-estructura.webp' | relative_url }}" alt="Estructura de la máquina CNC armada con perfiles de aluminio" loading="lazy"><figcaption>Bastidor y uniones de aluminio.</figcaption></figure>
+  <figure><img src="{{ '/assets/img/cnc/ensamble-estructura.webp' | relative_url }}" alt="Vista lateral del ensamble de la estructura CNC" loading="lazy"><figcaption>Vista del ensamble y sus soportes.</figcaption></figure>
+</div>
+
 <p>Durante el ensamble fuimos colocando y ajustando los perfiles para formar una base estable y los soportes superiores. También se integraron elementos de transmisión y sujeción. La alineación es importante: si los perfiles quedan inclinados o las uniones tienen juego, el movimiento puede perder precisión o presentar resistencia.</p>
 
 ### Elementos mecánicos y función de cada eje
@@ -67,8 +78,13 @@ permalink: /maquina-cnc/
 <p>Los motores paso a paso permiten dividir el movimiento en pequeños incrementos. En la propuesta se consideran motores NEMA 17 para mover los ejes. En el eje Y se utiliza un husillo T8 con tuerca bridada y un cople para transmitir el giro del motor. En el eje X se plantea una banda GT2 de 6 mm con polea de 20 dientes.</p>
 
 <figure class="fer-cnc-figure fer-cnc-figure--small">
-  <img src="{{ '/assets/img/cnc/motor.webp' | relative_url }}" alt="Motor paso a paso instalado en el conjunto de perfiles de la CNC" loading="lazy">
-  <figcaption>Vista del motor y de su montaje en la estructura.</figcaption>
+  <img src="{{ '/assets/img/cnc/motor-y-husillo.webp' | relative_url }}" alt="Motor paso a paso y husillo del mecanismo CNC" loading="lazy">
+  <figcaption>Vista del motor y del mecanismo de transmisión montado en la estructura.</figcaption>
+</figure>
+
+<figure class="fer-cnc-figure fer-cnc-figure--small">
+  <img src="{{ '/assets/img/cnc/primera-figura.webp' | relative_url }}" alt="Primera figura de prueba realizada con filamento 3D" loading="lazy">
+  <figcaption>Primera figura de filamento: evidencia de las pruebas iniciales con la herramienta.</figcaption>
 </figure>
 
 <p>Para que los ejes se desplacen de forma uniforme, los mecanismos deben estar alineados y firmes. También se debe comprobar que no existan obstáculos en el recorrido y que los soportes no se aflojen durante el funcionamiento.</p>
@@ -144,6 +160,10 @@ permalink: /maquina-cnc/
 .fer-cnc-figure figcaption,.fer-cnc-video figcaption{margin-top:.7rem;color:#71626a;font-size:.82rem;line-height:1.55}
 .fer-cnc-figure--small{max-width:680px}
 .fer-cnc-video video{width:100%;max-height:70vh;object-fit:contain;background:#171717;border-radius:10px}
+.fer-cnc-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.fer-cnc-gallery figure{margin:0;padding:.7rem;border:1px solid #eadfe3;border-radius:14px;background:#fff}
+.fer-cnc-gallery img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;border-radius:9px}
+.fer-cnc-gallery figcaption{margin-top:.55rem;color:#71626a;font-size:.8rem;line-height:1.5}
 .fer-cnc-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
 .fer-cnc-cards article{padding:1rem 1.1rem;border:1px solid #efe2b9;border-radius:14px;background:#fffdf5}
 .fer-cnc-cards h3{margin:.35rem 0 .45rem!important;color:#765b1f!important;font-size:1rem!important}
@@ -151,5 +171,5 @@ permalink: /maquina-cnc/
 .fer-cnc-number{font-size:.68rem;font-weight:800;letter-spacing:.12em;color:#a17b23}
 .fer-cnc-cards--three article{background:#fff9e8}
 .fer-cnc-source{margin-top:2rem;padding-top:1rem;border-top:1px solid #eadfe3;color:#766b70;font-size:.78rem;line-height:1.6}
-@media(max-width:700px){.fer-cnc-cards{grid-template-columns:1fr}.fer-cnc-highlight,.fer-cnc-closing{padding:1.1rem}.fer-cnc-figure,.fer-cnc-video{padding:.55rem}}
+@media(max-width:700px){.fer-cnc-gallery{grid-template-columns:1fr}.fer-cnc-cards{grid-template-columns:1fr}.fer-cnc-highlight,.fer-cnc-closing{padding:1.1rem}.fer-cnc-figure,.fer-cnc-video{padding:.55rem}}
 </style>
