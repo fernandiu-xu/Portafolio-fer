@@ -1,3 +1,13 @@
+
+<style>
+.fer-cubo-materials-wrap{overflow-x:auto;margin:1.2rem 0 2rem;border:1px solid #eadfe3;border-radius:14px;background:#fff}
+.fer-cubo-materials{width:100%;border-collapse:collapse;font-size:.96rem}
+.fer-cubo-materials th{background:#f2b4c5;color:#513b45;text-align:left;padding:.9rem 1rem}
+.fer-cubo-materials td{padding:.9rem 1rem;border-top:1px solid #eee5e8;vertical-align:middle}
+.fer-cubo-materials tbody tr:nth-child(even){background:#fff9fb}
+.fer-cubo-material-icon{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:.7rem;border:1px solid #f0dce3;border-radius:12px;background:#fff3f7;font-size:1.45rem;vertical-align:middle}
+@media(max-width:650px){.fer-cubo-materials{min-width:620px}}
+</style>
 ---
 layout: default
 title: Cubo en SolidWorks
@@ -11,6 +21,23 @@ nav_order: 5
 <p class="fer-page-intro">Del diseño de las piezas al corte láser de un cubo en madera MDF.</p>
 
 <div class="fer-project-meta"><span>SolidWorks</span><span>DXF y PDF</span><span>Glowforge</span><span>Corte láser</span><span>Madera MDF</span></div>
+
+
+## Lo que utilizamos
+<p>Para realizar el cubo utilizamos materiales, herramientas y programas que nos permitieron pasar del diseño digital a la fabricación física. Aquí se muestra cada elemento y la función que tuvo durante la práctica.</p>
+
+<div class="fer-cubo-materials-wrap">
+<table class="fer-cubo-materials">
+<thead><tr><th>Material</th><th>Cantidad</th><th>Uso</th></tr></thead>
+<tbody>
+<tr><td><span class="fer-cubo-material-icon" aria-hidden="true">🪵</span><strong>Madera MDF</strong></td><td>Según las piezas</td><td>Material utilizado para cortar las caras y formar el cubo.</td></tr>
+<tr><td><span class="fer-cubo-material-icon" aria-hidden="true">💻</span><strong>Computadora</strong></td><td>1</td><td>Diseñar las caras del cubo y preparar los archivos para fabricación.</td></tr>
+<tr><td><span class="fer-cubo-material-icon" aria-hidden="true">📐</span><strong>SolidWorks</strong></td><td>1 programa</td><td>Crear los diseños de las caras con sus medidas y uniones.</td></tr>
+<tr><td><span class="fer-cubo-material-icon" aria-hidden="true">📄</span><strong>Archivos DXF y PDF</strong></td><td>2 formatos</td><td>Exportar y convertir el diseño para utilizarlo en el proceso de corte.</td></tr>
+<tr><td><span class="fer-cubo-material-icon" aria-hidden="true">✂️</span><strong>Cortadora láser Glowforge</strong></td><td>1</td><td>Seguir los contornos del archivo y cortar las piezas en MDF.</td></tr>
+</tbody>
+</table>
+</div>
 
 ## El propósito de la práctica
 
