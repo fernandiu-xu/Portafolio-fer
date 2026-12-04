@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Máquina CNC
-nav_order: 7
+nav_order: 7.75
 permalink: /maquina-cnc/
 ---
 
@@ -98,7 +98,7 @@ permalink: /maquina-cnc/
 <p>Tomamos como referencia el diseño mecánico de la CNC documentada por Huber Giron. La máquina utiliza tres ejes cartesianos, pero cada uno tiene un mecanismo de transmisión diferente:</p>
 <div class="fer-cnc-cards">
   <article><span class="fer-cnc-number">EJE X</span><h3>Banda dentada GT2</h3><p>Este eje desplaza el carro a lo largo de la estructura mediante una polea de 20 dientes y una banda GT2. Las ruedas tipo V ayudan a guiar el recorrido. Es un sistema ligero y adecuado para un movimiento fluido.</p></article>
-  <article><span class="fer-cnc-number">EJE Y</span><h3>Husillo Acme T8</h3><p>El motor hace girar el husillo y la tuerca convierte ese giro en desplazamiento lineal. Las varillas lisas de 8 mm y los bloques lineales mantienen guiado el movimiento de este eje.</p></article>
+  <article><span class="fer-cnc-number">EJE Y</span><h3>Husillo Acme T8</h3><p>El motor hace girar el husillo y la tuerca convierte ese giro en desplazamiento lineal. El diseño de referencia usa varillas lisas de 8 mm como guías laterales. Como no encontramos varillas lisas adecuadas, reutilizamos dos tramos roscados que nos sobraron del husillo para guiar la mesa, uno a cada lado.</p></article>
   <article><span class="fer-cnc-number">EJE Z</span><h3>Piñón y cremallera</h3><p>Este es el movimiento vertical: el piñón engrana con la cremallera para subir o bajar el soporte donde va sujeto el lápiz 3D. En el diseño de referencia, estas piezas se fabrican mediante impresión 3D.</p></article>
 </div>
 <aside class="fer-cnc-axis-note"><strong>Importante:</strong> X, Y y Z nombran las direcciones de movimiento, no significan por sí solos “el eje de abajo” o “el de arriba”. En nuestro montaje, el eje Z es el que sube y baja el lápiz 3D; X e Y permiten el desplazamiento horizontal en dos direcciones perpendiculares. La posición física de cada mecanismo se entiende mejor observando la máquina desde el mismo lado.</aside>
@@ -112,6 +112,11 @@ permalink: /maquina-cnc/
   <img src="{{ '/assets/img/cnc/detalle-carro-x.webp' | relative_url }}" alt="Tres ruedas alrededor del perfil de aluminio en el carro del eje X" loading="lazy">
   <figcaption>Detalle del carro. Las tres ruedas lo guían sobre el perfil al desplazarse.</figcaption>
 </figure>
+</div>
+
+<div class="fer-cnc-gallery">
+  <figure><img src="{{ '/assets/img/cnc/banda-eje-x.webp' | relative_url }}" alt="Banda dentada y polea montadas en el perfil del eje X" loading="lazy"><figcaption>La banda y la polea transmiten el movimiento al carro del eje X.</figcaption></figure>
+  <figure><img src="{{ '/assets/img/cnc/husillo-guias-eje-y.webp' | relative_url }}" alt="Husillo central y dos tramos roscados a los lados del eje Y" loading="lazy"><figcaption>El husillo central mueve la mesa. Los tramos roscados laterales sirven como guías.</figcaption></figure>
 </div>
 
 ## 05 · Motores y transmisión
@@ -144,6 +149,11 @@ permalink: /maquina-cnc/
   <img src="{{ '/assets/img/cnc/componentes-control.webp' | relative_url }}" alt="Arduino UNO conectado por USB, CNC Shield y finales de carrera" loading="lazy">
   <figcaption>Componentes del control antes del montaje. Se ven el Arduino UNO, la CNC Shield y los interruptores de fin de carrera.</figcaption>
 </figure>
+
+<div class="fer-cnc-gallery">
+  <figure><img src="{{ '/assets/img/cnc/arduino-uno.webp' | relative_url }}" alt="Arduino UNO conectado por USB" loading="lazy"><figcaption>El Arduino UNO recibe las instrucciones de movimiento desde la computadora.</figcaption></figure>
+  <figure><img src="{{ '/assets/img/cnc/cnc-shield-cableada.webp' | relative_url }}" alt="CNC Shield con tres controladores y cables de los motores" loading="lazy"><figcaption>CNC Shield con los controladores y el cableado de los motores de los ejes X, Y y Z.</figcaption></figure>
+</div>
 
 ### Cambio de motores y CNC Shield
 
