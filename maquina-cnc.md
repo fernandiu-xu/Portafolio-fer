@@ -93,15 +93,17 @@ permalink: /maquina-cnc/
 
 <p>Durante el ensamble fuimos colocando y ajustando los perfiles para formar una base estable y los soportes superiores. También se integraron elementos de transmisión y sujeción. La alineación es importante: si los perfiles quedan inclinados o las uniones tienen juego, el movimiento puede perder precisión o presentar resistencia.</p>
 
-### Elementos mecánicos y función de cada eje
+### Cómo se mueve cada eje
+<p>Tomamos como referencia el diseño mecánico de la CNC documentada por Huber Giron. La máquina utiliza tres ejes cartesianos, pero cada uno tiene un mecanismo de transmisión diferente:</p>
 <div class="fer-cnc-cards">
-  <article><span class="fer-cnc-number">EJE X</span><h3>Banda GT2 y polea</h3><p>La polea del motor arrastra la banda dentada para desplazar el carro a lo largo del perfil. Las ruedas tipo V guían el movimiento y se debe mantener una tensión adecuada.</p></article>
-  <article><span class="fer-cnc-number">EJE Y</span><h3>Husillo Acme T8</h3><p>El motor hace girar el husillo y la tuerca transforma ese giro en desplazamiento lineal de la mesa. Las varillas y bloques lineales ayudan a mantener el recorrido guiado.</p></article>
-  <article><span class="fer-cnc-number">EJE Z</span><h3>Piñón y cremallera</h3><p>El piñón engrana con la cremallera y produce el movimiento vertical del soporte de la herramienta. Es necesario revisar el juego y que pueda soportar el peso del lápiz.</p></article>
+  <article><span class="fer-cnc-number">EJE X</span><h3>Banda dentada GT2</h3><p>Este eje desplaza el carro a lo largo de la estructura mediante una polea de 20 dientes y una banda GT2. Las ruedas tipo V ayudan a guiar el recorrido. Es un sistema ligero y adecuado para un movimiento fluido.</p></article>
+  <article><span class="fer-cnc-number">EJE Y</span><h3>Husillo Acme T8</h3><p>El motor hace girar el husillo y la tuerca convierte ese giro en desplazamiento lineal. Las varillas lisas de 8 mm y los bloques lineales mantienen guiado el movimiento de este eje.</p></article>
+  <article><span class="fer-cnc-number">EJE Z</span><h3>Piñón y cremallera</h3><p>Este es el movimiento vertical: el piñón engrana con la cremallera para subir o bajar el soporte donde va sujeto el lápiz 3D. En el diseño de referencia, estas piezas se fabrican mediante impresión 3D.</p></article>
 </div>
+<aside class="fer-cnc-axis-note"><strong>Importante:</strong> X, Y y Z nombran las direcciones de movimiento, no significan por sí solos “el eje de abajo” o “el de arriba”. En nuestro montaje, el eje Z es el que sube y baja el lápiz 3D; X e Y permiten el desplazamiento horizontal en dos direcciones perpendiculares. La posición física de cada mecanismo se entiende mejor observando la máquina desde el mismo lado.</aside>
 
 ## 05 · Motores y transmisión
-<p>Los motores paso a paso permiten dividir el movimiento en pequeños incrementos. En la propuesta se consideran motores NEMA 17 para mover los ejes. En el eje Y se utiliza un husillo T8 con tuerca bridada y un cople para transmitir el giro del motor. En el eje X se plantea una banda GT2 de 6 mm con polea de 20 dientes.</p>
+<p>Los motores paso a paso permiten dividir el movimiento en pequeños incrementos. Se consideran motores paso a paso NEMA 17. De acuerdo con el diseño mecánico de referencia, el eje X utiliza una banda GT2 de 6 mm con polea de 20 dientes; el eje Y utiliza un husillo Acme T8 con tuerca y cople; y el eje Z utiliza un mecanismo de piñón-cremallera para elevar o bajar el soporte de la herramienta.</p>
 
 <figure class="fer-cnc-figure fer-cnc-figure--small">
   <img src="{{ '/assets/img/cnc/motor-y-husillo.webp' | relative_url }}" alt="Motor paso a paso y husillo del mecanismo CNC" loading="lazy">
@@ -184,5 +186,8 @@ permalink: /maquina-cnc/
 .fer-cnc-materials tbody tr:nth-child(even){background:#fffaf0}
 .fer-cnc-material-icon{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin-right:.7rem;border:1px solid #f0dfb5;border-radius:12px;background:#fff8e5;font-size:1.4rem;vertical-align:middle}
 @media(max-width:650px){.fer-cnc-materials{min-width:690px}}
+<style>
+.fer-cnc-axis-note{margin:1rem 0 1.5rem;padding:1rem 1.2rem;border-left:4px solid #e7b83e;border-radius:8px;background:#fff9e9;color:#51462e;line-height:1.65}
+</style>
 </style>
 </style>
