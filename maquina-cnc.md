@@ -83,6 +83,17 @@ permalink: /maquina-cnc/
 
 <p>Durante el ensamble fuimos colocando y ajustando los perfiles para formar una base estable y los soportes superiores. También se integraron elementos de transmisión y sujeción. La alineación es importante: si los perfiles quedan inclinados o las uniones tienen juego, el movimiento puede perder precisión o presentar resistencia.</p>
 
+<div class="fer-cnc-gallery">
+<figure>
+  <img src="{{ '/assets/img/cnc/base-husillo.webp' | relative_url }}" alt="Vista superior de la base de aluminio con el husillo y el cople" loading="lazy">
+  <figcaption>Montaje de la base. El husillo atraviesa los apoyos y el cople lo une al motor.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/img/cnc/soportes-husillo.webp' | relative_url }}" alt="Rodamiento central y soportes laterales atornillados al perfil" loading="lazy">
+  <figcaption>Detalle del rodamiento del husillo y de los soportes de las guías de la mesa.</figcaption>
+</figure>
+</div>
+
 ### Cómo se mueve cada eje
 <p>Tomamos como referencia el diseño mecánico de la CNC documentada por Huber Giron. La máquina utiliza tres ejes cartesianos, pero cada uno tiene un mecanismo de transmisión diferente:</p>
 <div class="fer-cnc-cards">
@@ -91,6 +102,17 @@ permalink: /maquina-cnc/
   <article><span class="fer-cnc-number">EJE Z</span><h3>Piñón y cremallera</h3><p>Este es el movimiento vertical: el piñón engrana con la cremallera para subir o bajar el soporte donde va sujeto el lápiz 3D. En el diseño de referencia, estas piezas se fabrican mediante impresión 3D.</p></article>
 </div>
 <aside class="fer-cnc-axis-note"><strong>Importante:</strong> X, Y y Z nombran las direcciones de movimiento, no significan por sí solos “el eje de abajo” o “el de arriba”. En nuestro montaje, el eje Z es el que sube y baja el lápiz 3D; X e Y permiten el desplazamiento horizontal en dos direcciones perpendiculares. La posición física de cada mecanismo se entiende mejor observando la máquina desde el mismo lado.</aside>
+
+<div class="fer-cnc-gallery">
+<figure>
+  <img src="{{ '/assets/img/cnc/ensamble-eje-x.webp' | relative_url }}" alt="Vista frontal del puente con el motor, la banda y el carro del eje X" loading="lazy">
+  <figcaption>Ensamble del eje X. La banda transmite el movimiento del motor al carro.</figcaption>
+</figure>
+<figure>
+  <img src="{{ '/assets/img/cnc/detalle-carro-x.webp' | relative_url }}" alt="Tres ruedas alrededor del perfil de aluminio en el carro del eje X" loading="lazy">
+  <figcaption>Detalle del carro. Las tres ruedas lo guían sobre el perfil al desplazarse.</figcaption>
+</figure>
+</div>
 
 ## 05 · Motores y transmisión
 <p>Los motores paso a paso permiten dividir el movimiento en pequeños incrementos. Se consideran motores paso a paso NEMA 17. De acuerdo con el diseño mecánico de referencia, el eje X utiliza una banda GT2 de 6 mm con polea de 20 dientes; el eje Y utiliza un husillo Acme T8 con tuerca y cople; y el eje Z utiliza un mecanismo de piñón-cremallera para elevar o bajar el soporte de la herramienta.</p>
@@ -118,6 +140,11 @@ permalink: /maquina-cnc/
 
 <p>El control de movimiento y la extrusión son dos tareas distintas. GRBL estándar no controla un eje E de extrusor como lo haría el firmware de una impresora 3D. Por eso, la activación del lápiz requiere una solución eléctrica independiente y segura, además de pruebas para coordinar el movimiento con la salida del filamento.</p>
 
+<figure class="fer-cnc-figure fer-cnc-figure--small">
+  <img src="{{ '/assets/img/cnc/componentes-control.webp' | relative_url }}" alt="Arduino UNO conectado por USB, CNC Shield y finales de carrera" loading="lazy">
+  <figcaption>Componentes del control antes del montaje. Se ven el Arduino UNO, la CNC Shield y los interruptores de fin de carrera.</figcaption>
+</figure>
+
 ### Trayectoria de prueba en OpenBuilds CONTROL
 
 <p>En el editor de G-code se programó un cuadrado de prueba. Los movimientos en X y en Y forman el contorno y el movimiento en Z cambia la altura entre capas. La vista 3D muestra el recorrido antes de enviarlo a la máquina y permite revisar el orden de los movimientos.</p>
@@ -138,12 +165,23 @@ permalink: /maquina-cnc/
   <figcaption>Primera prueba de la CNC · video sin sonido. Se muestra como evidencia del primer intento, no como resultado definitivo.</figcaption>
 </figure>
 
-<figure class="fer-cnc-figure fer-cnc-figure--small">
-  <img src="{{ '/assets/img/cnc/primera-figura.webp' | relative_url }}" alt="Primera figura de prueba realizada con filamento 3D" loading="lazy">
-  <figcaption>Primera figura de filamento: evidencia de las pruebas iniciales con la herramienta.</figcaption>
-</figure>
-
 <p>Después de esta etapa, el trabajo debía continuar con la revisión de la estructura, el ajuste de los mecanismos, la comprobación de los sentidos de giro y la integración del sistema de control. También era necesario comprobar que la herramienta quedara firmemente sujeta y que el recorrido no provocara choques.</p>
+
+### Prueba previa de tiempo por vuelta
+
+<p>Antes del resultado final, cronometramos cuánto tardaba la máquina en completar cada vuelta. El cronómetro mostró un tiempo total de <strong>1 minuto y 18,32 segundos</strong>.</p>
+
+| Vuelta | Tiempo registrado |
+| --- | ---: |
+| 1 | 31,10 s |
+| 2 | 19,34 s |
+| 3 | 14,59 s |
+| 4 | 13,27 s |
+
+<figure class="fer-cnc-figure fer-cnc-figure--small">
+  <img src="{{ '/assets/img/cnc/cronometro-vueltas.webp' | relative_url }}" alt="Cronómetro de la prueba previa con cuatro vueltas y un total de 1 minuto y 18,32 segundos" loading="lazy">
+  <figcaption>Registro del cronómetro durante la prueba de tiempo por vuelta.</figcaption>
+</figure>
 
 ## 09 · Qué aprendimos y qué se debe validar
 <p id="aprendizajes">Este proyecto nos permitió relacionar el diseño digital con la construcción física. No basta con que una pieza se vea correcta en CAD: también debe coincidir con las medidas reales, ensamblarse sin interferencias y soportar las fuerzas y movimientos para los que fue diseñada.</p>
@@ -168,6 +206,11 @@ permalink: /maquina-cnc/
 
 ## 10 · Resultado final
 <p id="resultado">En el resultado final se ve la CNC con el lápiz 3D instalado y el montaje en funcionamiento.</p>
+
+<figure class="fer-cnc-figure fer-cnc-figure--small">
+  <img src="{{ '/assets/img/cnc/primera-figura.webp' | relative_url }}" alt="Pieza morada de filamento obtenida con el lápiz 3D" loading="lazy">
+  <figcaption>Pieza de filamento morado obtenida en la prueba del resultado final.</figcaption>
+</figure>
 
 <figure class="fer-cnc-video fer-cnc-video--final">
   <video controls playsinline muted preload="metadata">
