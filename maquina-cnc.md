@@ -167,6 +167,26 @@ permalink: /maquina-cnc/
 
 <p>Después de esta etapa, el trabajo debía continuar con la revisión de la estructura, el ajuste de los mecanismos, la comprobación de los sentidos de giro y la integración del sistema de control. También era necesario comprobar que la herramienta quedara firmemente sujeta y que el recorrido no provocara choques.</p>
 
+### Pruebas adicionales de la CNC
+
+<p>Estas dos grabaciones documentan otras pruebas de funcionamiento que hicimos durante el proyecto.</p>
+
+<figure class="fer-cnc-video">
+  <video controls playsinline muted preload="metadata" aria-label="Prueba adicional de la CNC, grabación 44">
+    <source src="{{ '/assets/videos/cnc/prueba-adicional-44.mp4' | relative_url }}" type="video/mp4">
+    Tu navegador no puede reproducir este video.
+  </video>
+  <figcaption>Prueba adicional de la CNC · grabación 44 · sin sonido.</figcaption>
+</figure>
+
+<figure class="fer-cnc-video">
+  <video controls playsinline muted preload="metadata" aria-label="Prueba adicional de la CNC, grabación 45">
+    <source src="{{ '/assets/videos/cnc/prueba-adicional-45.mp4' | relative_url }}" type="video/mp4">
+    Tu navegador no puede reproducir este video.
+  </video>
+  <figcaption>Prueba adicional de la CNC · grabación 45 · sin sonido.</figcaption>
+</figure>
+
 ### Prueba previa de tiempo por vuelta
 
 <p>Antes del resultado final, cronometramos cuánto tardaba la máquina en completar cada vuelta. El cronómetro mostró un tiempo total de <strong>1 minuto y 18,32 segundos</strong>.</p>
