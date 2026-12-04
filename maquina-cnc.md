@@ -149,6 +149,11 @@ permalink: /maquina-cnc/
 
 <p>Durante las pruebas tuvimos problemas con los conectores de los motores originales. Los sustituimos por otros motores paso a paso NEMA con un cableado diferente y también cambiamos la CNC Shield. Después de ajustar las conexiones, volvimos a probar el montaje y la CNC funcionó correctamente.</p>
 
+<figure class="fer-cnc-figure fer-cnc-figure--small">
+  <img src="{{ '/assets/img/cnc/motor-nema-nuevo.webp' | relative_url }}" alt="Motor paso a paso NEMA de reemplazo con su conector y cableado" loading="lazy">
+  <figcaption>Uno de los motores NEMA nuevos, con el conector y el cableado que usamos en el montaje final.</figcaption>
+</figure>
+
 ### Trayectoria de prueba en OpenBuilds CONTROL
 
 <p>En el editor de G-code se programó un cuadrado de prueba. Los movimientos en X y en Y forman el contorno y el movimiento en Z cambia la altura entre capas. La vista 3D muestra el recorrido antes de enviarlo a la máquina y permite revisar el orden de los movimientos.</p>
