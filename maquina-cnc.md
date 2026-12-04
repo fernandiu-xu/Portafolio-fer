@@ -145,6 +145,10 @@ permalink: /maquina-cnc/
   <figcaption>Componentes del control antes del montaje. Se ven el Arduino UNO, la CNC Shield y los interruptores de fin de carrera.</figcaption>
 </figure>
 
+### Cambio de motores y CNC Shield
+
+<p>Durante las pruebas tuvimos problemas con los conectores de los motores originales. Los sustituimos por otros motores paso a paso NEMA con un cableado diferente y también cambiamos la CNC Shield. Después de ajustar las conexiones, volvimos a probar el montaje y la CNC funcionó correctamente.</p>
+
 ### Trayectoria de prueba en OpenBuilds CONTROL
 
 <p>En el editor de G-code se programó un cuadrado de prueba. Los movimientos en X y en Y forman el contorno y el movimiento en Z cambia la altura entre capas. La vista 3D muestra el recorrido antes de enviarlo a la máquina y permite revisar el orden de los movimientos.</p>
